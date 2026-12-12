@@ -1,9 +1,9 @@
 ## Hi there 👋
 - 🔭 I’m currently working on...
-- -3D games in Unity & Web
-- Commonplace (coming soon)
-- [The Meadow Game](https://eyes8.itch.io/open-field/), a multiplayer wisp-like sandbox with meta commands
-- [LOUTRA](https://store.steampowered.com/app/4007750/Loutra_Inaugural_Group_Show/), an immersive artist residency videogame
+
+- Commonplace, automated provenance research for images you collect on any device. Images are pulled in via Syncthing & converted to usable filetypes, and a local-LLM powered scout tool searches the net for the images and builds a catalogue record of artist names and URLs. Its a version of X & Instagram bookmarks or pinterest boards that you actually return to, and its locally-owned and self-hosted.
+- [The Meadow Game](https://eyes8.itch.io/open-field/), a multiplayer sandbox hang-out videogame, built in ThreeJS
+- [LOUTRA](https://store.steampowered.com/app/4007750/Loutra_Inaugural_Group_Show/), an immersive artist residency videogame & virtual art exhibition, built in Unity
 
 <!--
 **jaymulholland/jaymulholland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
