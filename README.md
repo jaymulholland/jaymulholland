@@ -5,7 +5,7 @@
 - [The Meadow Game](https://eyes8.itch.io/open-field/), a multiplayer sandbox hang-out videogame, built in ThreeJS
 - [LOUTRA](https://store.steampowered.com/app/4007750/Loutra_Inaugural_Group_Show/), an immersive artist residency videogame & virtual art exhibition, built in Unity
 
-- Completed:
+  Completed:
 - [refbook](https://ref-book.vercel.app), a webapp that loads image collections or video frames and surfaces them randomly at timed intervals, so art students can do drawing/painting studies
 - [claude-recolor](https://github.com/jaymulholland/claude-recolor), a handy plugin that lets you run one command to customise the colour of the logos and the Clawd character
 - [bash-gloss](https://github.com/jaymulholland/bash-gloss), employs a local LLM to compute a brief summary of bash commands that claude attempts to run, so you can understand its actions better
